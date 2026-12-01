@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Speaker" format=3 uid="uid://7ny4kr4hgp1g"]
+
+[ext_resource type="Script" uid="uid://boue4iwsrgih7" path="res://scripts/speaker_emotion.gd" id="1_mlvi8"]
+[ext_resource type="Texture2D" uid="uid://csnyo8qoisbrx" path="res://assets/dialogue/speakers/Rex-standard.png" id="1_oaehm"]
+[ext_resource type="Script" uid="uid://reuiif3x2luo" path="res://scripts/speaker.gd" id="2_657ys"]
+
+[sub_resource type="Resource" id="Resource_k5n7q"]
+script = ExtResource("1_mlvi8")
+texture = ExtResource("1_oaehm")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[resource]
+script = ExtResource("2_657ys")
+name = "Rex"
+emotions = Dictionary[String, ExtResource("1_mlvi8")]({
+"standard": SubResource("Resource_k5n7q")
+})
+primary = Color(0.37254903, 0.44313726, 0.19607843, 1)
+secondary = Color(0.7176471, 0.47058824, 0.38431373, 1)

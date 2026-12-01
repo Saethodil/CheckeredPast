@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="Speaker" format=3 uid="uid://bly3fw1ws3t60"]
+
+[ext_resource type="Script" uid="uid://boue4iwsrgih7" path="res://scripts/speaker_emotion.gd" id="1_udm0d"]
+[ext_resource type="Texture2D" uid="uid://d05ndd55ektoe" path="res://assets/dialogue/speakers/Suzy-standard.png" id="1_vpsi8"]
+[ext_resource type="Texture2D" uid="uid://b8d1fe5kmqsar" path="res://assets/dialogue/speakers/Suzy-sad.png" id="2_o3cxg"]
+[ext_resource type="Texture2D" uid="uid://3pq46eoqsch4" path="res://assets/dialogue/speakers/Suzy-confident.png" id="3_smcp3"]
+[ext_resource type="Texture2D" uid="uid://hbat883yiw5" path="res://assets/dialogue/speakers/Suzy-unconfident.png" id="4_jdsk2"]
+[ext_resource type="Texture2D" uid="uid://dc5atoel5oufd" path="res://assets/dialogue/speakers/Suzy-embarassed.png" id="5_n3t3p"]
+[ext_resource type="Texture2D" uid="uid://dw2tlsthjbvct" path="res://assets/dialogue/speakers/Suzy-angry.png" id="6_n3t3p"]
+[ext_resource type="Texture2D" uid="uid://0urlqigadknu" path="res://assets/dialogue/speakers/Suzy-annoyed.png" id="7_ro5jp"]
+[ext_resource type="Texture2D" uid="uid://6t7uimswpfqx" path="res://assets/dialogue/speakers/Suzy-thrilled.png" id="8_udm0d"]
+[ext_resource type="Script" uid="uid://reuiif3x2luo" path="res://scripts/speaker.gd" id="10_f27vt"]
+
+[sub_resource type="Resource" id="Resource_3joqf"]
+script = ExtResource("1_udm0d")
+texture = ExtResource("6_n3t3p")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[sub_resource type="Resource" id="Resource_5cgvx"]
+script = ExtResource("1_udm0d")
+texture = ExtResource("7_ro5jp")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[sub_resource type="Resource" id="Resource_wiwr0"]
+script = ExtResource("1_udm0d")
+texture = ExtResource("3_smcp3")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[sub_resource type="Resource" id="Resource_a4opx"]
+script = ExtResource("1_udm0d")
+texture = ExtResource("5_n3t3p")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[sub_resource type="Resource" id="Resource_if1vp"]
+script = ExtResource("1_udm0d")
+texture = ExtResource("2_o3cxg")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[sub_resource type="Resource" id="Resource_k0ana"]
+script = ExtResource("1_udm0d")
+texture = ExtResource("1_vpsi8")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[sub_resource type="Resource" id="Resource_qk6go"]
+script = ExtResource("1_udm0d")
+texture = ExtResource("8_udm0d")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[sub_resource type="Resource" id="Resource_0k1rq"]
+script = ExtResource("1_udm0d")
+texture = ExtResource("4_jdsk2")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[resource]
+script = ExtResource("10_f27vt")
+name = "Suzy"
+emotions = Dictionary[String, ExtResource("1_udm0d")]({
+"angry": SubResource("Resource_3joqf"),
+"annoyed": SubResource("Resource_5cgvx"),
+"confident": SubResource("Resource_wiwr0"),
+"embarassed": SubResource("Resource_a4opx"),
+"sad": SubResource("Resource_if1vp"),
+"standard": SubResource("Resource_k0ana"),
+"thrilled": SubResource("Resource_qk6go"),
+"unconfident": SubResource("Resource_0k1rq")
+})
+primary = Color(0.7647059, 0.23529412, 0.2509804, 1)
+secondary = Color(0.93333334, 0.79607844, 0.5647059, 1)

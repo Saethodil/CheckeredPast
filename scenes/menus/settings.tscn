@@ -1,0 +1,281 @@
+[gd_scene format=3 uid="uid://b0hmf0p6ge23e"]
+
+[ext_resource type="Script" uid="uid://0vtw61xp2jj" path="res://scripts/menus/settings.gd" id="1_del6v"]
+[ext_resource type="Script" uid="uid://c8ue4fk8ugfss" path="res://scripts/menus/volume_slider.gd" id="3_e7wif"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gjs24"]
+content_margin_left = 6.0
+content_margin_top = 1.0
+content_margin_right = 6.0
+content_margin_bottom = 6.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yrcfj"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_44wmd"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="LabelSettings" id="LabelSettings_1g033"]
+font_size = 32
+font_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_01roj"]
+texture_margin_left = 16.0
+texture_margin_top = 16.0
+texture_margin_right = 16.0
+texture_margin_bottom = 16.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_wqwn7"]
+font_size = 32
+font_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ynxk2"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 4
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_12nvk"]
+bg_color = Color(0.6039216, 0.8980392, 0.8352941, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qy2ln"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 4
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m52it"]
+bg_color = Color(0.6039216, 0.8980392, 0.8352941, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dbevg"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+expand_margin_left = 2.0
+expand_margin_top = 2.0
+expand_margin_right = 2.0
+expand_margin_bottom = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5j0ne"]
+bg_color = Color(0.6039216, 0.8980392, 0.8352941, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+corner_detail = 4
+
+[node name="Settings" type="CanvasLayer" unique_id=2023804780]
+script = ExtResource("1_del6v")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1279422703]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -135.5
+offset_bottom = 135.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 128
+theme_override_constants/margin_right = 128
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1218590715]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=1749447303]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/VBoxContainer/MarginContainer" unique_id=782522509]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+focus_neighbor_bottom = NodePath("../../PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MusicVolumeSlider")
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+theme_override_colors/font_focus_color = Color(0.6039216, 0.8980392, 0.8352941, 1)
+theme_override_colors/font_pressed_color = Color(0.23921569, 0.5019608, 0.6392157, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_gjs24")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yrcfj")
+theme_override_styles/focus = SubResource("StyleBoxFlat_44wmd")
+text = "< Back"
+alignment = 0
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer/MarginContainer" unique_id=661539396]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_stretch_ratio = 2.0
+text = "Settings"
+label_settings = SubResource("LabelSettings_1g033")
+horizontal_alignment = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/VBoxContainer" unique_id=634702913]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxTexture_01roj")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/PanelContainer" unique_id=2041999354]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer" unique_id=600615567]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=552423666]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1568471]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Music"
+label_settings = SubResource("LabelSettings_wqwn7")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=254963609]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_top = 6
+
+[node name="MusicVolumeSlider" type="HSlider" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer" unique_id=198820065]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_top = NodePath("../../../../../../MarginContainer/BackButton")
+focus_neighbor_bottom = NodePath("../../../HBoxContainer2/MarginContainer/SFXVolumeSlider")
+mouse_filter = 2
+theme_override_styles/slider = SubResource("StyleBoxFlat_ynxk2")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_12nvk")
+max_value = 1.0
+step = 0.1
+value = 0.5
+script = ExtResource("3_e7wif")
+bus_name = "Music"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=341556126]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=624742266]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "SFX"
+label_settings = SubResource("LabelSettings_wqwn7")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=186185815]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_top = 6
+
+[node name="SFXVolumeSlider" type="HSlider" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer" unique_id=1505066907]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_top = NodePath("../../../HBoxContainer/MarginContainer/MusicVolumeSlider")
+focus_neighbor_bottom = NodePath("../../../HBoxContainer3/MarginContainer/DialogueVolumeSlider")
+mouse_filter = 2
+theme_override_styles/slider = SubResource("StyleBoxFlat_qy2ln")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_m52it")
+max_value = 1.0
+step = 0.1
+value = 0.5
+script = ExtResource("3_e7wif")
+bus_name = "SFX"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=549243053]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1375471001]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Dialogue"
+label_settings = SubResource("LabelSettings_wqwn7")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=644549862]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_top = 6
+
+[node name="DialogueVolumeSlider" type="HSlider" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer" unique_id=872003652]
+unique_name_in_owner = true
+layout_mode = 2
+focus_neighbor_top = NodePath("../../../HBoxContainer2/MarginContainer/SFXVolumeSlider")
+focus_neighbor_bottom = NodePath(".")
+mouse_filter = 2
+theme_override_styles/slider = SubResource("StyleBoxFlat_dbevg")
+theme_override_styles/grabber_area = SubResource("StyleBoxFlat_5j0ne")
+max_value = 1.0
+step = 0.1
+value = 0.5
+script = ExtResource("3_e7wif")
+bus_name = "Dialogue"
+
+[node name="DialogueVolumeChangeSoundPlayer" type="AudioStreamPlayer" parent="." unique_id=503267919]
+volume_db = 4.0
+bus = &"Dialogue"
+
+[node name="SFXVolumeChangeSoundPlayer" type="AudioStreamPlayer" parent="." unique_id=351995552]
+bus = &"SFX"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/MarginContainer/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="drag_ended" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MusicVolumeSlider" to="." method="_on_music_volume_slider_drag_ended"]
+[connection signal="drag_started" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MusicVolumeSlider" to="." method="_on_music_volume_slider_drag_started"]
+[connection signal="focus_entered" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MusicVolumeSlider" to="." method="_on_music_volume_slider_focus_entered"]
+[connection signal="focus_exited" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MusicVolumeSlider" to="." method="_on_music_volume_slider_focus_exited"]
+[connection signal="mouse_entered" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MusicVolumeSlider" to="." method="_on_music_volume_slider_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/MusicVolumeSlider" to="." method="_on_music_volume_slider_mouse_exited"]
+[connection signal="drag_ended" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_drag_ended"]
+[connection signal="drag_started" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_drag_started"]
+[connection signal="focus_entered" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_focus_entered"]
+[connection signal="focus_exited" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_focus_exited"]
+[connection signal="mouse_entered" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MarginContainer/SFXVolumeSlider" to="." method="_on_sfx_volume_slider_mouse_exited"]
+[connection signal="drag_ended" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer/DialogueVolumeSlider" to="." method="_on_dialogue_volume_slider_drag_ended"]
+[connection signal="drag_started" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer/DialogueVolumeSlider" to="." method="_on_dialogue_volume_slider_drag_started"]
+[connection signal="focus_entered" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer/DialogueVolumeSlider" to="." method="_on_dialogue_volume_slider_focus_entered"]
+[connection signal="focus_exited" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer/DialogueVolumeSlider" to="." method="_on_dialogue_volume_slider_focus_exited"]
+[connection signal="mouse_entered" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer/DialogueVolumeSlider" to="." method="_on_dialogue_volume_slider_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer3/MarginContainer/DialogueVolumeSlider" to="." method="_on_dialogue_volume_slider_mouse_exited"]

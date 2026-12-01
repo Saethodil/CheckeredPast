@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RoadSlot" format=3 uid="uid://cdsqvdq2tmpl3"]
+
+[ext_resource type="PackedScene" uid="uid://cro8v5ys8eljq" path="res://scenes/roads/road_curve_down_1.tscn" id="1_wi0ne"]
+[ext_resource type="Script" uid="uid://d3xtrv4niysf3" path="res://scripts/road_slot.gd" id="2_338ft"]
+[ext_resource type="Texture2D" uid="uid://dn4bodakcepd0" path="res://assets/sprites/signs/sign_curve_down_2.png" id="3_wi0ne"]
+[ext_resource type="Texture2D" uid="uid://c5s66l2poilpk" path="res://assets/sprites/signs/sign.png" id="4_338ft"]
+
+[resource]
+script = ExtResource("2_338ft")
+scene = ExtResource("1_wi0ne")
+sign = ExtResource("3_wi0ne")
+sign_background = ExtResource("4_338ft")
+direction = Vector2(0, 1)
+metadata/_custom_type_script = "uid://d3xtrv4niysf3"

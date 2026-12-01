@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="Speaker" format=3 uid="uid://ba3hxh2i664me"]
+
+[ext_resource type="Texture2D" uid="uid://dvbbf2d88xltm" path="res://assets/dialogue/speakers/Toto-standard.png" id="1_5ejo8"]
+[ext_resource type="Script" uid="uid://boue4iwsrgih7" path="res://scripts/speaker_emotion.gd" id="1_dpi37"]
+[ext_resource type="Texture2D" uid="uid://et13y1qha20k" path="res://assets/dialogue/speakers/Toto-angry.png" id="3_1bwku"]
+[ext_resource type="Script" uid="uid://reuiif3x2luo" path="res://scripts/speaker.gd" id="3_4g6uf"]
+
+[sub_resource type="Resource" id="Resource_a6y5l"]
+script = ExtResource("1_dpi37")
+texture = ExtResource("3_1bwku")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[sub_resource type="Resource" id="Resource_it2a3"]
+script = ExtResource("1_dpi37")
+texture = ExtResource("1_5ejo8")
+metadata/_custom_type_script = "uid://boue4iwsrgih7"
+
+[resource]
+script = ExtResource("3_4g6uf")
+name = "Toto"
+emotions = Dictionary[String, ExtResource("1_dpi37")]({
+"angry": SubResource("Resource_a6y5l"),
+"standard": SubResource("Resource_it2a3")
+})
+primary = Color(0.89411765, 0.44705883, 0.34901962, 1)
+secondary = Color(0.69803923, 0.21176471, 0.34117648, 1)

@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://rkft6yod16vy"]
+
+[ext_resource type="Texture2D" uid="uid://ilgwo1ovb1i2" path="res://assets/sprites/gear_shift_progress_indicator.png" id="1_cysrf"]
+
+[sub_resource type="Animation" id="Animation_e0ie0"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:theme_override_constants/margin_bottom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [-5]
+}
+
+[sub_resource type="Animation" id="Animation_dbg1m"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:theme_override_constants/margin_bottom")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [-8, -7, -6]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_01v17"]
+_data = {
+&"RESET": SubResource("Animation_e0ie0"),
+&"idle": SubResource("Animation_dbg1m")
+}
+
+[node name="TutorialIndicator" type="MarginContainer" unique_id=2047586532]
+
+[node name="NextIndicator" type="MarginContainer" parent="." unique_id=1729853711]
+layout_mode = 2
+theme_override_constants/margin_bottom = -5
+
+[node name="TextureRect" type="TextureRect" parent="NextIndicator" unique_id=177970179]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+texture = ExtResource("1_cysrf")
+stretch_mode = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="NextIndicator" unique_id=178809154]
+libraries/ = SubResource("AnimationLibrary_01v17")
+autoplay = &"idle"

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dh34qlu4tkae8"]
+
+[ext_resource type="Script" uid="uid://c612nifhn06tn" path="res://scripts/dialogue/dialogue.gd" id="1_cpw6a"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_cpw6a"]
+random_pitch = 1.0594631
+
+[node name="Dialogue" type="MarginContainer" unique_id=545279329]
+script = ExtResource("1_cpw6a")
+
+[node name="LetterDisplayTimer" type="Timer" parent="." unique_id=32873622]
+one_shot = true
+
+[node name="SpeechAudioPlayer" type="AudioStreamPlayer" parent="." unique_id=826760123]
+stream = SubResource("AudioStreamRandomizer_cpw6a")
+volume_db = -4.0
+bus = &"Dialogue"
+
+[node name="DialogueContainer" type="Control" parent="." unique_id=778875568]
+layout_mode = 2

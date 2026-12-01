@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://d2x2oc8gxc1a"]
+
+[ext_resource type="Script" uid="uid://8ofhdjxw3ria" path="res://scripts/hud/hud_progress.gd" id="2_xap1c"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_34wtn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_5ten4"]
+font_color = Color(0.8980392, 0.9372549, 0.9372549, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_34wtn"]
+font_color = Color(0.8980392, 0.9372549, 0.9372549, 1)
+
+[node name="HudProgress" type="PanelContainer" unique_id=382724434]
+theme_override_styles/panel = SubResource("StyleBoxEmpty_34wtn")
+script = ExtResource("2_xap1c")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=753907504]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1507673880]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="ValueLabel" type="Label" parent="MarginContainer/HBoxContainer" unique_id=457087933]
+layout_mode = 2
+text = "16%"
+label_settings = SubResource("LabelSettings_5ten4")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=1219884422]
+visible = false
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=694040186]
+layout_mode = 2
+text = "Progress"
+label_settings = SubResource("LabelSettings_34wtn")

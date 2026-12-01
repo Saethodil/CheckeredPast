@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c10s3ifiuut2q"]
+
+[ext_resource type="Script" uid="uid://c6kcmdbujqwdm" path="res://scripts/hud/hud_progress_bar.gd" id="1_ijbr2"]
+[ext_resource type="Texture2D" uid="uid://ikottuhvi1sl" path="res://assets/sprites/level_progress.png" id="2_j0ms8"]
+[ext_resource type="Texture2D" uid="uid://bxr3xbfnkkemu" path="res://assets/sprites/level_progress_strip.png" id="3_gmsq2"]
+[ext_resource type="PackedScene" uid="uid://rkft6yod16vy" path="res://scenes/tutorial_indicator.tscn" id="4_o16rb"]
+
+[node name="HudProgressBar" type="MarginContainer" unique_id=1413192475]
+script = ExtResource("1_ijbr2")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=1950044988]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+max_value = 1.0
+step = 0.0
+value = 1.0
+nine_patch_stretch = true
+stretch_margin_left = 1
+stretch_margin_top = 1
+stretch_margin_right = 1
+stretch_margin_bottom = 1
+texture_progress = ExtResource("2_j0ms8")
+
+[node name="StripRect" type="TextureRect" parent="TextureProgressBar" unique_id=365811085]
+layout_mode = 0
+offset_left = 2.0
+offset_right = 3.0
+offset_bottom = 5.0
+texture = ExtResource("3_gmsq2")
+stretch_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="TextureProgressBar" unique_id=933191216]
+layout_mode = 0
+offset_right = 7.0
+offset_bottom = 6.0
+
+[node name="TutorialIndicator" parent="TextureProgressBar/MarginContainer" unique_id=2047586532 instance=ExtResource("4_o16rb")]
+layout_mode = 2

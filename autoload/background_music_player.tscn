@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d3v3gtpr4oqvf"]
+
+[ext_resource type="Script" uid="uid://cqvypp7kk3l8n" path="res://autoload/background_music_player.gd" id="6_lsxa4"]
+
+[sub_resource type="AudioStreamInteractive" id="AudioStreamInteractive_gtw3i"]
+_transitions = {
+Vector2i(-1, -1): {
+"fade_beats": 2.0,
+"fade_mode": 2,
+"from_time": 0,
+"to_time": 1
+}
+}
+
+[node name="BackgroundMusicPlayer" type="AudioStreamPlayer" unique_id=705837476]
+stream = SubResource("AudioStreamInteractive_gtw3i")
+bus = &"Music"
+script = ExtResource("6_lsxa4")

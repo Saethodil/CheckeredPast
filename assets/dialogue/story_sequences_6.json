@@ -1,0 +1,105 @@
+{
+	"name": "Pre-Race 3",
+	"location": "Track",
+	"weather": "autumn",
+	"music": "training",
+	"dialogue": [
+		{
+			"type": "interlude",
+			"text": "6 months later",
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "concerned",
+			"text": "Hey.",
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "standard",
+			"text":
+				[
+					"Hey...",
+                    "I'm a little surprised to see you here to be honest."
+				],
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "standard",
+			"text": "It's the championship race. I wouldn't miss it for the world.",
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "standard",
+			"text": "But how did you know?",
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "standard",
+			"text": "You think I stopped paying attention or caring?",
+			"type": "speech"
+		},
+		{
+			"type": "pause",
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "embarassed",
+			"text":
+			[
+				"Look, I'm sorry for storming off that day.",
+                "I didn't know how to 'undo' that, you know?"
+			],
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "standard",
+			"text":
+			[
+				"Undo what? I’m always here for you.",
+				"Even if you apparently don't need it.",
+                "I mean, you made it all the way to the championship here mostly on your own, didn’t you?"
+			],
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "unconfident",
+			"text": "What do you mean mostly?",
+			"type": "speech"
+		},
+		{
+			"speaker": "Toto",
+			"emotion": "standard",
+			"text": "Ruff.",
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "standard",
+			"text": "You're right Toto. I couldn't have done it without you.",
+			"type": "speech"
+		},
+		{
+			"speaker": "Rex",
+			"emotion": "standard",
+			"music": "rex",
+			"text":
+				[
+					"Ah what a wonderful family reunion.",
+                    "Why wasn't I invited? I'm practically your bigger brother Suze."
+				],
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "confident",
+			"text": "Save it for the track. Let's race.",
+			"type": "speech"
+		}
+	]
+}

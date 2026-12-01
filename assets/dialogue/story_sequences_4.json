@@ -1,0 +1,94 @@
+{
+  "name": "Pre-Race 2",
+  "location": "Garage",
+  "weather": "winter",
+  "time_skip": "8 months",
+  "music": "garage",
+  "dialogue": [
+	{
+	  "type": "interlude",
+	  "text": "8 months later",
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "concerned",
+	  "text": "How's the leg, kiddo?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "standard",
+	  "text": "It's alright.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "concerned",
+	  "text": "You sure you’re ready for this?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "standard",
+	  "text": "I'm good Unc. The crash was 3 months ago and my leg was only somewhat bruised.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "concerned",
+	  "text": "That's not what I meant…",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "annoyed",
+	  "text": [
+		"I was so close to challenging that sleaze.",
+		"I'm sure he had something to do with my brakes failing.",
+        "...and Dad's accident too."
+	  ],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "angry",
+	  "text": [
+		"And now I've lost months of progress."
+	  ],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "confident",
+	  "text": [
+		"But I'm more fired up than ever!",
+        "I'm coming for you Rex."
+	  ],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Toto",
+	  "emotion": "angry",
+	  "text": "Ruff!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": "You know.. You remind me a lot of your old man.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "embarassed",
+	  "text": "Thanks! That’s so sweet of you to say.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "unenthused",
+	  "text": "I didn't say that was a good thing.",
+	  "type": "speech"
+	}
+  ]
+}

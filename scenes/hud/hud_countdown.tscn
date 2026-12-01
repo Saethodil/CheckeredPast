@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bvv3isjfwdys"]
+
+[ext_resource type="PackedScene" uid="uid://ddxcwtaavgn8e" path="res://scenes/hud/hud_countdown_light.tscn" id="1_7jlfy"]
+[ext_resource type="Script" uid="uid://dp1mabmtn4yi0" path="res://scripts/hud/hud_countdown.gd" id="1_xa4lc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_5ten4"]
+font_size = 64
+font_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+
+[node name="HudCountdown" type="CenterContainer" unique_id=921100519]
+offset_right = 82.0
+offset_bottom = 24.0
+script = ExtResource("1_xa4lc")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1011373366]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="1" parent="HBoxContainer" unique_id=945876494 instance=ExtResource("1_7jlfy")]
+layout_mode = 2
+
+[node name="2" parent="HBoxContainer" unique_id=1922545226 instance=ExtResource("1_7jlfy")]
+layout_mode = 2
+
+[node name="3" parent="HBoxContainer" unique_id=212609841 instance=ExtResource("1_7jlfy")]
+layout_mode = 2
+
+[node name="GoLabel" type="Label" parent="." unique_id=1771545109]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+text = "GO!!"
+label_settings = SubResource("LabelSettings_5ten4")
+
+[node name="SFX" type="Node" parent="." unique_id=138364762]
+
+[node name="Warning" type="AudioStreamPlayer" parent="SFX" unique_id=738785517]
+bus = &"SFX"
+
+[node name="Finish" type="AudioStreamPlayer" parent="SFX" unique_id=1061002336]
+bus = &"SFX"
+
+[node name="CountdownTimer" type="Timer" parent="." unique_id=772571687]
+one_shot = true

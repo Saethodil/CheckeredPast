@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://cq3pc2to2ruty"]
+
+[ext_resource type="Texture2D" uid="uid://drscu4gt0af6p" path="res://assets/sprites/roads/road_straight.png" id="1_n72np"]
+[ext_resource type="Script" uid="uid://bw81bactcw7rl" path="res://scripts/road.gd" id="1_sjfnl"]
+[ext_resource type="Texture2D" uid="uid://bcrpknmrulug6" path="res://assets/sprites/roads/finish-checker.png" id="3_s0yje"]
+[ext_resource type="PackedScene" uid="uid://bsrxkip8nutv6" path="res://scenes/particles/confetti.tscn" id="4_01veo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5ten4"]
+size = Vector2(320, 59)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sjfnl"]
+size = Vector2(320, 38)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vu5k8"]
+size = Vector2(20, 360)
+
+[sub_resource type="Curve2D" id="Curve2D_pw7st"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, 19, 0, 0, 0, 0, 320, 19)
+}
+point_count = 2
+
+[node name="Straight" type="Node2D" unique_id=463063445]
+script = ExtResource("1_sjfnl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1415926740]
+texture = ExtResource("1_n72np")
+centered = false
+
+[node name="DirtArea" type="Area2D" parent="." unique_id=326282892]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DirtArea" unique_id=1570120252]
+position = Vector2(160, -33)
+shape = SubResource("RectangleShape2D_5ten4")
+debug_color = Color(0, 0.64705884, 0.2, 0.41960785)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="DirtArea" unique_id=701038226]
+position = Vector2(160, 70.5)
+shape = SubResource("RectangleShape2D_5ten4")
+debug_color = Color(0, 0.64705884, 0.2, 0.41960785)
+
+[node name="RoadArea" type="Area2D" parent="." unique_id=1123823941]
+collision_layer = 16
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RoadArea" unique_id=492752016]
+position = Vector2(160, 19)
+shape = SubResource("RectangleShape2D_sjfnl")
+
+[node name="Markers" type="Node2D" parent="." unique_id=875735339]
+
+[node name="Entrance" type="Marker2D" parent="Markers" unique_id=1873355441]
+
+[node name="Exit" type="Marker2D" parent="Markers" unique_id=1328487734]
+position = Vector2(320, 0)
+
+[node name="FinishArea" type="Area2D" parent="." unique_id=1645959127]
+position = Vector2(282, 0)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FinishArea" unique_id=1734397526]
+position = Vector2(0, 20)
+shape = SubResource("RectangleShape2D_vu5k8")
+debug_color = Color(0.6636468, 0.51315254, 9.62615e-07, 0.41960785)
+
+[node name="FlagSprite" type="Sprite2D" parent="FinishArea" unique_id=788913262]
+visible = false
+position = Vector2(-10, 0)
+texture = ExtResource("3_s0yje")
+centered = false
+
+[node name="Confetti" parent="FinishArea" unique_id=1919882328 instance=ExtResource("4_01veo")]
+unique_name_in_owner = true
+
+[node name="Confetti2" parent="FinishArea" unique_id=1273895546 instance=ExtResource("4_01veo")]
+unique_name_in_owner = true
+position = Vector2(10, 37)
+
+[node name="Confetti3" parent="FinishArea" unique_id=1553095112 instance=ExtResource("4_01veo")]
+unique_name_in_owner = true
+position = Vector2(20, 0)
+
+[node name="Confetti4" parent="FinishArea" unique_id=871367706 instance=ExtResource("4_01veo")]
+unique_name_in_owner = true
+position = Vector2(30, 37)
+
+[node name="IdealPath" type="Path2D" parent="." unique_id=481889170]
+curve = SubResource("Curve2D_pw7st")
+
+[connection signal="body_entered" from="DirtArea" to="." method="_on_dirt_area_body_entered"]
+[connection signal="body_entered" from="RoadArea" to="." method="_on_road_area_body_entered"]
+[connection signal="body_entered" from="FinishArea" to="." method="_on_finish_area_body_entered"]

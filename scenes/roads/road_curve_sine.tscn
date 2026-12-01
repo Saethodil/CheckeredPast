@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://rpfbsfmq0sny"]
+
+[ext_resource type="Script" uid="uid://bw81bactcw7rl" path="res://scripts/road.gd" id="1_5fdm1"]
+[ext_resource type="Texture2D" uid="uid://ctnjsp862eyg6" path="res://assets/sprites/roads/road_sine_curve.png" id="2_4ii3c"]
+[ext_resource type="Texture2D" uid="uid://bcrpknmrulug6" path="res://assets/sprites/roads/finish-checker.png" id="3_6nad4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_om2cb"]
+size = Vector2(20, 360)
+
+[sub_resource type="Curve2D" id="Curve2D_oa0yf"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, 62, 0, 0, 0, 0, 67, 58, 0, 0, 0, 0, 110, 43, 0, 0, 0, 0, 150, 30, 0, 0, 0, 0, 176, 18, 0, 0, 0, 0, 216, 18, 0, 0, 0, 0, 255, 23, 0, 0, 0, 0, 302, 41, 0, 0, 0, 0, 406, 91, 0, 0, 0, 0, 445, 101, 0, 0, 0, 0, 493, 100, 0, 0, 0, 0, 528, 88, 0, 0, 0, 0, 566, 66, 0, 0, 0, 0, 606, 61, 0, 0, 0, 0, 650, 60)
+}
+point_count = 15
+
+[node name="CurveSine" type="Node2D" unique_id=463063445]
+script = ExtResource("1_5fdm1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1415926740]
+texture = ExtResource("2_4ii3c")
+centered = false
+
+[node name="RoadArea" type="Area2D" parent="." unique_id=326282892]
+collision_layer = 16
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="RoadArea" unique_id=130135983]
+polygon = PackedVector2Array(0, 43, 32, 41, 67, 37, 115, 17, 131, 10, 153, 4, 184, 0, 225, 1, 248, 2, 274, 8, 304, 18, 326, 27, 373, 51, 417, 72, 450, 81, 469, 83, 492, 77, 516, 69, 542, 53, 562, 46, 599, 43, 650, 42, 650, 80, 612, 80, 586, 83, 572, 90, 551, 103, 529, 112, 499, 120, 437, 121, 407, 115, 373, 102, 293, 62, 245, 45, 223, 40, 205, 38, 190, 40, 155, 49, 117, 67, 88, 75, 43, 78, 1, 79)
+
+[node name="Markers" type="Node2D" parent="." unique_id=2052461488]
+
+[node name="Entrance" type="Marker2D" parent="Markers" unique_id=273801873]
+position = Vector2(0, 42)
+
+[node name="Exit" type="Marker2D" parent="Markers" unique_id=1288841120]
+position = Vector2(650, 42)
+
+[node name="DirtArea" type="Area2D" parent="." unique_id=523428330]
+collision_layer = 4
+collision_mask = 2
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="DirtArea" unique_id=700904754]
+position = Vector2(0, -40)
+polygon = PackedVector2Array(0, 78, 34, 77, 68, 72, 132, 45, 183, 36, 251, 38, 297, 51, 390, 95, 420, 109, 454, 118, 470, 120, 479, 118, 517, 105, 549, 85, 575, 80, 650, 78, 650, -20, 0, -20)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="DirtArea" unique_id=965937476]
+position = Vector2(0, 117)
+polygon = PackedVector2Array(60, -34, 98, -38, 157, -63, 185, -73, 215, -75, 243, -68, 282, -55, 400, 0, 433, 8, 501, 8, 551, -8, 584, -29, 616, -34, 650, -34, 649, 82, 108, 82, 0, 83, 0, -33)
+
+[node name="FinishArea" type="Area2D" parent="." unique_id=1556258757]
+position = Vector2(441, 100)
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FinishArea" unique_id=1224041470]
+position = Vector2(160, 20)
+shape = SubResource("RectangleShape2D_om2cb")
+debug_color = Color(0.6636468, 0.51315254, 9.62615e-07, 0.41960785)
+
+[node name="FlagSprite" type="Sprite2D" parent="FinishArea" unique_id=370676228]
+visible = false
+position = Vector2(-10, -22)
+texture = ExtResource("3_6nad4")
+centered = false
+
+[node name="IdealPath" type="Path2D" parent="." unique_id=2098959539]
+curve = SubResource("Curve2D_oa0yf")
+
+[connection signal="body_entered" from="RoadArea" to="." method="_on_road_area_body_entered"]
+[connection signal="body_entered" from="DirtArea" to="." method="_on_dirt_area_body_entered"]
+[connection signal="body_entered" from="FinishArea" to="." method="_on_finish_area_body_entered"]

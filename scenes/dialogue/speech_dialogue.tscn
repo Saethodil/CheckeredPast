@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cexesblkga4y4"]
+
+[ext_resource type="Script" uid="uid://b70sr5y5oy1r2" path="res://scripts/dialogue/speech_dialogue.gd" id="1_bia7e"]
+
+[node name="SpeechDialogue" type="MarginContainer" unique_id=1347874773]
+offset_right = 640.0
+offset_bottom = 360.0
+script = ExtResource("1_bia7e")
+
+[node name="SpeechContainer" type="Control" parent="." unique_id=1335411365]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="LetterDisplayTimer" type="Timer" parent="." unique_id=125192731]
+one_shot = true
+
+[connection signal="timeout" from="LetterDisplayTimer" to="." method="_on_letter_display_timeout"]

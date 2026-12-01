@@ -1,0 +1,146 @@
+{
+	"name": "Post-Race 2",
+	"location": "Track",
+	"weather": "winter",
+	"music": "victory",
+	"dialogue": [
+		{
+			"speaker": "Suzy",
+			"emotion": "unconfident",
+			"text": "Whewie! That's one step closer.",
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "standard",
+			"text": "Nice job!",
+			"type": "speech"
+		},
+		{
+			"speaker": "Rex",
+			"emotion": "standard",
+			"music": "rex",
+			"text":
+				[
+					"I'm amazed.",
+					"It's been 8 months and you've barely moved up the ranks at all.",
+                    "I was hoping you were more like your father."
+				],
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "angry",
+			"text": "You don't know anything about him!",
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "concerned",
+			"text": "Hang on now Su-",
+			"type": "speech"
+		},
+		{
+			"speaker": "Rex",
+			"emotion": "standard",
+			"text":
+				[
+					"What? Didn't ol' Fender here tell you?",
+					"Your father took me under his wing a couple of years before his accident.",
+					"He said he saw a lot of potential in me.",
+					"I guess he wanted someone worthy to pass his legacy onto.",
+					"That’s probably why he wanted to race me for his last race and pass his car to a worthy successor.",
+				],
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "annoyed",
+			"text": [
+				"You really love hearing yourself talk, don't you?",
+                "I guess when you drive as slow as you do you have to make up for all of the noise your car isn't making."
+			],
+			"type": "speech"
+		},
+		{
+			"speaker": "Rex",
+			"emotion": "standard",
+			"text":
+				[
+					"Cute. But let's talk next if you ever get to challenging me.",
+                    "Later, 'Unc'."
+				],
+			"type": "speech"
+		},
+		{
+			"type": "pause",
+			"music": "none",
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "concerned",
+			"text": "Suz-",
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "angry",
+			"text":
+				[
+					"Don't...",
+					"All this time I thought Rex stole my dad's car.",
+                    "Why didn't you tell me?"
+				],
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "sad",
+			"text": "Your father told me not to.",
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "sad",
+			"text": "Is there anything else you're not telling me?",
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "sad",
+			"text":
+				[
+					"...",
+                    "I'm sorry."
+				],
+			"type": "speech"
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "angry",
+			"text": "No! I...",
+			"type": "speech"
+		},
+		{
+			"type": "pause",
+		},
+		{
+			"speaker": "Suzy",
+			"emotion": "sad",
+			"text": "I think I need to keep at this on my own for now.",
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "sad",
+			"text": "... I understand.",
+			"type": "speech"
+		},
+		{
+			"speaker": "Fender",
+			"emotion": "sad",
+			"text": "If you need anything, I'm here for you kiddo.",
+			"type": "speech"
+		}
+	]
+}

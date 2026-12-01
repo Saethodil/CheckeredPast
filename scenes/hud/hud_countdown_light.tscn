@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ddxcwtaavgn8e"]
+
+[ext_resource type="Script" uid="uid://bbqoaeqorm78i" path="res://scripts/hud/hud_countdown_light.gd" id="1_7uicd"]
+[ext_resource type="Texture2D" uid="uid://bd1d2rlnvakgf" path="res://assets/sprites/light_off.png" id="1_hctiw"]
+[ext_resource type="Texture2D" uid="uid://d2xrdyokccuci" path="res://assets/sprites/light_on.png" id="2_sqpm8"]
+
+[node name="HudCountdownLight" type="MarginContainer" unique_id=945876494]
+script = ExtResource("1_7uicd")
+
+[node name="Off" type="TextureRect" parent="." unique_id=971768771]
+layout_mode = 2
+texture = ExtResource("1_hctiw")
+stretch_mode = 2
+
+[node name="On" type="TextureRect" parent="." unique_id=1211636614]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+texture = ExtResource("2_sqpm8")

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cxktws177dnwe"]
+
+[ext_resource type="Script" uid="uid://u8d7e6p5unk4" path="res://autoload/fade_transition.gd" id="1_ir2wg"]
+
+[node name="FadeTransition" type="CanvasLayer" unique_id=2118093911]
+process_mode = 3
+layer = 10
+script = ExtResource("1_ir2wg")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=544605163]
+modulate = Color(1, 1, 1, 0)
+offset_right = 640.0
+offset_bottom = 360.0

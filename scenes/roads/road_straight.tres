@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="RoadSlot" format=3 uid="uid://bifbimhi5lc5d"]
+
+[ext_resource type="PackedScene" uid="uid://cq3pc2to2ruty" path="res://scenes/roads/road_straight.tscn" id="1_17gly"]
+[ext_resource type="Script" uid="uid://d3xtrv4niysf3" path="res://scripts/road_slot.gd" id="1_e7udo"]
+
+[resource]
+script = ExtResource("1_e7udo")
+scene = ExtResource("1_17gly")
+metadata/_custom_type_script = "uid://d3xtrv4niysf3"

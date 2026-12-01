@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://kumw68eakia6"]
+
+[ext_resource type="Texture2D" uid="uid://bjhsh2jukrx6c" path="res://assets/sprites/hud_panel_left.png" id="1_wbos1"]
+[ext_resource type="Script" uid="uid://doovdmyx6a820" path="res://scripts/hud/hud_standings.gd" id="2_dyq7i"]
+[ext_resource type="PackedScene" uid="uid://rkft6yod16vy" path="res://scenes/tutorial_indicator.tscn" id="4_dyq7i"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4waxo"]
+texture = ExtResource("1_wbos1")
+texture_margin_right = 1.0
+texture_margin_bottom = 1.0
+
+[sub_resource type="LabelSettings" id="LabelSettings_5ten4"]
+font_color = Color(0.8980392, 0.9372549, 0.9372549, 1)
+
+[node name="HudStandings" type="PanelContainer" unique_id=382724434]
+theme_override_styles/panel = SubResource("StyleBoxTexture_4waxo")
+script = ExtResource("2_dyq7i")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=753907504]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 3
+
+[node name="Label" type="Label" parent="MarginContainer" unique_id=457087933]
+layout_mode = 2
+text = "1st"
+label_settings = SubResource("LabelSettings_5ten4")
+
+[node name="TutorialIndicator" parent="MarginContainer" unique_id=2047586532 instance=ExtResource("4_dyq7i")]
+layout_mode = 2

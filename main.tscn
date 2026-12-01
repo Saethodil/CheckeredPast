@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dxeau54djcohp"]
+
+[ext_resource type="Script" uid="uid://dxh4wfh2mpv5g" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://osbrnno0a1eo" path="res://scenes/particles/particle_preloader.tscn" id="2_0xm2m"]
+
+[node name="Main" type="Node2D" unique_id=1674459273]
+script = ExtResource("1_ig7tw")
+
+[node name="ParticlePreloader" parent="." unique_id=763923781 instance=ExtResource("2_0xm2m")]
+
+[node name="BackgroundLayer" type="CanvasLayer" parent="." unique_id=1943035484]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="BackgroundLayer" unique_id=909286586]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MenuContainer" type="Node2D" parent="." unique_id=1438912221]
+
+[node name="GameContainer" type="Node2D" parent="." unique_id=1728753694]
+
+[connection signal="completed" from="ParticlePreloader" to="." method="_on_particle_preloader_completed"]

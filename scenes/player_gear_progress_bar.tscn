@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://mvd40g277mvp"]
+
+[ext_resource type="Script" uid="uid://dfkfmtb224vsg" path="res://scripts/player_gear_progress_bar.gd" id="2_utvl2"]
+
+[node name="PlayerGearProgressBar" type="Control" unique_id=2139698890]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 24.0
+offset_bottom = 6.0
+script = ExtResource("2_utvl2")

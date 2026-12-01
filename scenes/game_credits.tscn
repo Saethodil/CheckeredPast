@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://cob8o28sm4ey1"]
+
+[ext_resource type="Script" uid="uid://b0a26ugsuryvl" path="res://scripts/game_credits.gd" id="1_gi71o"]
+[ext_resource type="Texture2D" uid="uid://dxc0cfrps284h" path="res://assets/sprites/fall.png" id="3_oyl55"]
+[ext_resource type="Script" uid="uid://d01i62423i2v4" path="res://scripts/race_camera.gd" id="4_dfngv"]
+[ext_resource type="PackedScene" uid="uid://duaqmpkyucs3a" path="res://scenes/player.tscn" id="5_1nwtx"]
+[ext_resource type="Script" uid="uid://ds3jqgske8263" path="res://scripts/game_credits_track_manager.gd" id="8_gi71o"]
+[ext_resource type="PackedScene" uid="uid://d13workfht3rm" path="res://scenes/particles/leaves.tscn" id="9_b0dhh"]
+[ext_resource type="Resource" uid="uid://bifbimhi5lc5d" path="res://scenes/roads/road_straight.tres" id="9_ik3i5"]
+
+[sub_resource type="Gradient" id="Gradient_6hng4"]
+offsets = PackedFloat32Array(0, 0.36805555, 1)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.40784314, 1, 1, 1, 0.8509804)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_c6ju4"]
+gradient = SubResource("Gradient_6hng4")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bsyre"]
+texture = SubResource("GradientTexture2D_c6ju4")
+
+[node name="GameCredits" type="Node2D" unique_id=1916487370]
+y_sort_enabled = true
+script = ExtResource("1_gi71o")
+
+[node name="CreditsScroll" type="CanvasLayer" parent="." unique_id=905435554]
+
+[node name="CreditsPanel" type="PanelContainer" parent="CreditsScroll" unique_id=1446788953]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -350.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_bsyre")
+
+[node name="CreditsLabel" type="RichTextLabel" parent="CreditsScroll" unique_id=2129204820]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 0)
+offset_left = 290.0
+offset_top = 393.5
+offset_right = 640.0
+offset_bottom = 1111.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/normal_font_size = 24
+text = "Made by:
+
+Saethodil
+the_salty_pretzel
+
+
+
+Special thanks to:
+
+Carrois Apostrophe (Ralph du Carrois)
+Finger Paint (Font)
+
+Sandoll Communication
+Nanum Pen Script (Font)
+
+ChevyRay
+Supersoft (Font)
+
+Bluefever Software
+Godot 4.5+ Top Down Racer 2
+
+bess 
+Comfy52 palette from Lospec
+
+
+
+And of course...
+"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Background" type="Parallax2D" parent="." unique_id=1246747206]
+repeat_size = Vector2(320, 180)
+repeat_times = 3
+
+[node name="Sprite" type="Sprite2D" parent="Background" unique_id=1411081717]
+texture = ExtResource("3_oyl55")
+centered = false
+
+[node name="Level" type="Node2D" parent="." unique_id=2035203399]
+
+[node name="Roads" type="Node2D" parent="Level" unique_id=56588034]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=662701963 node_paths=PackedStringArray("target")]
+position = Vector2(7, 156)
+zoom = Vector2(2, 2)
+process_callback = 0
+limit_left = 0
+limit_top = -140
+limit_bottom = 140
+position_smoothing_enabled = true
+editor_draw_limits = true
+editor_draw_drag_margin = true
+script = ExtResource("4_dfngv")
+target = NodePath("../Player")
+
+[node name="Player" parent="." unique_id=1803294097 instance=ExtResource("5_1nwtx")]
+z_index = 1
+position = Vector2(7, 43)
+
+[node name="TrackManager" type="Node" parent="." unique_id=1553407531 node_paths=PackedStringArray("road_container")]
+script = ExtResource("8_gi71o")
+straight_slot = ExtResource("9_ik3i5")
+road_container = NodePath("../Level/Roads")
+metadata/_custom_type_script = "uid://ds3jqgske8263"
+
+[node name="VFX" type="Node2D" parent="." unique_id=741094909]
+
+[node name="Leaves" parent="VFX" unique_id=758923855 instance=ExtResource("9_b0dhh")]

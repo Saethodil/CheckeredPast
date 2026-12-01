@@ -1,0 +1,176 @@
+{
+  "name": "Post-Race 3",
+  "location": "Track",
+  "weather": "autumn",
+  "music": "victory",
+  "dialogue": [
+	{
+	  "speaker": "Suzy",
+	  "emotion": "thrilled",
+	  "text": "We did it! We did it!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "thrilled",
+	  "text": "You did amazing kid!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Toto",
+	  "emotion": "standard",
+	  "text": "Ruff!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "text": "I can't believe I lost..",
+	  "type": "speech"
+	},
+	{
+	  "type": "pause"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "text": [
+		  "But a win's a win.",
+		  "You really are your father's daughter.",
+          "And you've earned the keys to his car."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "thrilled",
+	  "text": "Yessss! Finally!",
+	  "type": "speech"
+	},
+	{
+	  "type": "pause"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "confident",
+	  "text":
+		[
+		  "You know, you really aren't as insufferable as I thought you were.",
+          "And I hate to admit it, but you're a heck of a driver too."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "text": "Thanks, I guess?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": "That's the Rex I used to know.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text":
+		[
+		  "Wolf always saw great things in you even back when you were that shy kid coming to the meets but not speaking to anyone.",
+		  "Wolf always told you you needed more confidence.",
+          "But somewhere along the way you mistook confidence for arrogance and lost your way."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "text": "...",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text":
+		[
+		  "As for you Suzy..",
+		   "I'm sorry I couldn’t tell you sooner but your father took Rex under his wing because he wanted to give you a goal to strive for.",
+		   "He cared for both of you and wanted you both to push each other to be the best you could be.",
+           "He made me promise not to say anything until you two had met in the championship race."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "sad",
+	  "text": "It was his dying wish.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "sad",
+	  "text": [
+		  "He was ill for years before his accident and was losing his vision.",
+          "He didn't want you to know but set all this in motion just in case."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "sad",
+	  "text": "Dad...",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "text": "Wolf...",
+	  "type": "speech"
+	},
+	{
+	  "type": "pause"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "embarassed",
+	  "text":
+		[
+		  "Well..",
+		  "I'm no good at this mushy stuff.",
+          "But I'm really craving a BBQ chicken pizza right about now."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "standard",
+	  "text": "You guys in?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "text": "I'm game if you’ll have me.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "thrilled",
+	  "text": "Race you to it!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Toto",
+	  "emotion": "standard",
+	  "text": "Ruff!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "thrilled",
+	  "text": "Let's go!",
+	  "type": "speech"
+	}
+  ]
+}

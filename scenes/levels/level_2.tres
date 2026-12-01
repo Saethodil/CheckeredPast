@@ -1,0 +1,134 @@
+[gd_resource type="Resource" script_class="Level" format=3 uid="uid://c071r03ey1yux"]
+
+[ext_resource type="Script" uid="uid://bable5sembgr" path="res://scripts/drivatar_config.gd" id="1_w70sn"]
+[ext_resource type="Texture2D" uid="uid://bt3xpjovyfw6" path="res://assets/sprites/snow.png" id="1_xa8i5"]
+[ext_resource type="Resource" uid="uid://bifbimhi5lc5d" path="res://scenes/roads/road_straight.tres" id="6_774oh"]
+[ext_resource type="Resource" uid="uid://c00dgc7h413g4" path="res://scenes/drivatars/jen.tres" id="6_r640c"]
+[ext_resource type="Resource" uid="uid://43ew5ntetpi5" path="res://scenes/drivatars/walt.tres" id="8_jfdwa"]
+[ext_resource type="Resource" uid="uid://da01gg1kk8mjb" path="res://scenes/drivatars/chloe.tres" id="9_774oh"]
+[ext_resource type="Script" uid="uid://b8vcen8aotvr1" path="res://scripts/level.gd" id="10_lyjsa"]
+[ext_resource type="Script" uid="uid://cc4uhgle2ltwt" path="res://scripts/level_segment.gd" id="11_r640c"]
+[ext_resource type="Resource" uid="uid://cmse64fusnnpb" path="res://scenes/roads/road_curve_up_1.tres" id="13_jfdwa"]
+[ext_resource type="Resource" uid="uid://ckqtcqlunjxhx" path="res://scenes/roads/road_curve_up_long.tres" id="13_pocue"]
+[ext_resource type="Resource" uid="uid://b83gn7sjmuxgq" path="res://scenes/roads/road_split.tres" id="14_fgeqo"]
+[ext_resource type="Resource" uid="uid://c4qm3i4jn3yv1" path="res://scenes/roads/road_curve_down_long.tres" id="14_jfdwa"]
+[ext_resource type="Resource" uid="uid://drnuagno6cr0h" path="res://scenes/roads/road_u_curve_down.tres" id="15_774oh"]
+[ext_resource type="Resource" uid="uid://cdsqvdq2tmpl3" path="res://scenes/roads/road_curve_down_1.tres" id="16_eno5t"]
+
+[sub_resource type="Resource" id="Resource_3v2ag"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 4
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_eno5t"]
+script = ExtResource("11_r640c")
+slot = ExtResource("13_jfdwa")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_h861m"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_gd7j6"]
+script = ExtResource("11_r640c")
+slot = ExtResource("16_eno5t")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_2k62w"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_2eui5"]
+script = ExtResource("11_r640c")
+slot = ExtResource("14_fgeqo")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_1yd51"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_oxuu6"]
+script = ExtResource("11_r640c")
+slot = ExtResource("16_eno5t")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_j2buh"]
+script = ExtResource("11_r640c")
+slot = ExtResource("13_jfdwa")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_ut87i"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 1
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_jfdwa"]
+script = ExtResource("11_r640c")
+slot = ExtResource("15_774oh")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_wl68c"]
+script = ExtResource("11_r640c")
+slot = ExtResource("15_774oh")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_fgeqo"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 3
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_lyjsa"]
+script = ExtResource("11_r640c")
+slot = ExtResource("13_jfdwa")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_pocue"]
+script = ExtResource("11_r640c")
+slot = ExtResource("16_eno5t")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_el7e3"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_oyl55"]
+script = ExtResource("11_r640c")
+slot = ExtResource("13_pocue")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_oyirk"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_774oh"]
+script = ExtResource("11_r640c")
+slot = ExtResource("14_jfdwa")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_d6qwy"]
+script = ExtResource("11_r640c")
+slot = ExtResource("6_774oh")
+repeat_count = 4
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[resource]
+script = ExtResource("10_lyjsa")
+segments = Array[ExtResource("11_r640c")]([SubResource("Resource_3v2ag"), SubResource("Resource_eno5t"), SubResource("Resource_h861m"), SubResource("Resource_gd7j6"), SubResource("Resource_2k62w"), SubResource("Resource_2eui5"), SubResource("Resource_1yd51"), SubResource("Resource_oxuu6"), SubResource("Resource_j2buh"), SubResource("Resource_ut87i"), SubResource("Resource_jfdwa"), SubResource("Resource_wl68c"), SubResource("Resource_fgeqo"), SubResource("Resource_lyjsa"), SubResource("Resource_pocue"), SubResource("Resource_el7e3"), SubResource("Resource_oyl55"), SubResource("Resource_oyirk"), SubResource("Resource_774oh"), SubResource("Resource_d6qwy")])
+drivatars = Array[ExtResource("1_w70sn")]([ExtResource("6_r640c"), ExtResource("8_jfdwa"), ExtResource("9_774oh")])
+background = ExtResource("1_xa8i5")
+music = "race_2"
+vfx = 1
+metadata/_custom_type_script = "uid://b8vcen8aotvr1"

@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cvaklkmm2ahl8"]
+
+[ext_resource type="Script" uid="uid://dcpvr7gr3u0bi" path="res://scripts/tutorial_input_hint.gd" id="1_6gkk8"]
+[ext_resource type="Texture2D" uid="uid://bo84ul576lpei" path="res://assets/sprites/input_background.png" id="1_xb4k5"]
+[ext_resource type="Texture2D" uid="uid://dlwf68gvgq0cx" path="res://assets/sprites/input_right.png" id="2_6gkk8"]
+
+[sub_resource type="Animation" id="Animation_jlbru"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BackgroundHint:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ForegroundHint:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_r4gae"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BackgroundHint:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0, 1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ForegroundHint:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [Vector2(0, 0), Vector2(0, 3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pm7bp"]
+_data = {
+&"RESET": SubResource("Animation_jlbru"),
+&"idle": SubResource("Animation_r4gae")
+}
+
+[node name="TutorialInputHint" type="Node2D" unique_id=1501865621]
+script = ExtResource("1_6gkk8")
+
+[node name="BackgroundHint" type="Sprite2D" parent="." unique_id=923756640]
+texture = ExtResource("1_xb4k5")
+centered = false
+hframes = 2
+
+[node name="ForegroundHint" type="Sprite2D" parent="." unique_id=611637510]
+texture = ExtResource("2_6gkk8")
+centered = false
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=300882729]
+libraries/ = SubResource("AnimationLibrary_pm7bp")
+autoplay = &"idle"

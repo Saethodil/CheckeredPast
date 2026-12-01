@@ -1,0 +1,96 @@
+{
+  "name": "Pre-Race 1",
+  "location": "Garage",
+  "weather": "spring",
+  "music": "training",
+  "dialogue": [
+	{
+	  "type": "interlude",
+	  "text": "2 months later"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "concerned",
+	  "text": "It’s the big day! Are you ready for your first race?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "unconfident",
+	  "text": "I’m fine... I’m ready..",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": "Scared out of your mind, huh?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "embarassed",
+	  "text": "Like you would not believe!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": "Good! Use it.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "false_confidence",
+	  "text": "Right...",
+	  "type": "speech"
+	},
+	{
+	  "type": "pause"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "embarassed",
+	  "text": "...How?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": "Just remember why we’re doing this and all the work you’ve put in so far. You can’t fail!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "unconfident",
+	  "text": "Riiiight...",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "unenthused",
+	  "text": "And finding your helmet wouldn’t hurt. We’re gonna be late.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "embarassed",
+	  "text": "Oh, I almost forgot! Now where did I put it...",
+	  "type": "speech"
+	},
+	{
+	  "type": "pause"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "unconfident",
+	  "text": "Okay, let’s get going!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Toto",
+	  "emotion": "standard",
+	  "text": "Ruff!",
+	  "type": "speech"
+	}
+  ]
+}

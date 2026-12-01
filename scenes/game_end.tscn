@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://bgimokihx5v4f"]
+
+[ext_resource type="Script" uid="uid://ftce2klh3he0" path="res://scripts/game_end.gd" id="1_hr20t"]
+[ext_resource type="Texture2D" uid="uid://byhxhxna0mhe7" path="res://assets/dialogue/Garage-autumn.png" id="2_bjp3d"]
+[ext_resource type="Texture2D" uid="uid://bqgjkycfpe4wd" path="res://assets/dialogue/Credits-background.png" id="3_344vo"]
+[ext_resource type="PackedScene" uid="uid://cpd2vcgwjvyw1" path="res://scenes/particles/slow_leaves.tscn" id="3_c6nph"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bsyre"]
+font_size = 32
+font_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_hr20t"]
+font_size = 32
+font_color = Color(0.101960786, 0.12156863, 0.18039216, 1)
+
+[node name="GameEnd" type="CanvasLayer" unique_id=1175678615]
+script = ExtResource("1_hr20t")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=609068869]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="GarageBackground" type="TextureRect" parent="." unique_id=1209996798]
+offset_right = 640.0
+offset_bottom = 560.0
+texture = ExtResource("2_bjp3d")
+metadata/_edit_use_anchors_ = true
+
+[node name="PizzaBackground" type="TextureRect" parent="." unique_id=192215223]
+visible = false
+offset_right = 640.0
+offset_bottom = 360.0
+texture = ExtResource("3_344vo")
+
+[node name="SlowLeaves" parent="." unique_id=1749770783 instance=ExtResource("3_c6nph")]
+position = Vector2(414, 110)
+emitting = true
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1648595030]
+visible = false
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -90.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/margin_bottom = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=308588823]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1313843711]
+unique_name_in_owner = true
+layout_mode = 2
+text = "You win!"
+label_settings = SubResource("LabelSettings_bsyre")
+horizontal_alignment = 1
+
+[node name="TitleLabel2" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1428813238]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Thank you for playing :)"
+label_settings = SubResource("LabelSettings_hr20t")
+horizontal_alignment = 1

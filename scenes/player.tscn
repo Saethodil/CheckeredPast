@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://duaqmpkyucs3a"]
+
+[ext_resource type="PackedScene" uid="uid://doiyueuotoj53" path="res://scenes/car_appearance.tscn" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://fnyemsptgcuo" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="PackedScene" uid="uid://mvd40g277mvp" path="res://scenes/player_gear_progress_bar.tscn" id="3_y4r1p"]
+[ext_resource type="Script" uid="uid://c1qh7sqiq27yd" path="res://scripts/player_gears_component.gd" id="4_dqkch"]
+[ext_resource type="Script" uid="uid://rpdnx617xg55" path="res://scripts/player_gear_meta.gd" id="5_qlg0r"]
+[ext_resource type="PackedScene" uid="uid://bgr2ckbuadg7m" path="res://scenes/particles/rainbow.tscn" id="6_d2wvv"]
+[ext_resource type="PackedScene" uid="uid://bt22x3cnc02on" path="res://scenes/particles/puff.tscn" id="7_3v2ag"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5ten4"]
+size = Vector2(25, 4)
+
+[sub_resource type="Resource" id="Resource_cd6ng"]
+script = ExtResource("5_qlg0r")
+max_speed = 70.0
+acceleration = 50.0
+friction = 15.0
+dirt_friction = 100.0
+metadata/_custom_type_script = "uid://rpdnx617xg55"
+
+[sub_resource type="Resource" id="Resource_dqkch"]
+script = ExtResource("5_qlg0r")
+min_speed = 50.0
+max_speed = 120.0
+acceleration = 30.0
+friction = 30.0
+dirt_friction = 100.0
+metadata/_custom_type_script = "uid://rpdnx617xg55"
+
+[sub_resource type="Resource" id="Resource_tuyoq"]
+script = ExtResource("5_qlg0r")
+min_speed = 100.0
+max_speed = 200.0
+acceleration = 30.0
+friction = 30.0
+dirt_friction = 100.0
+metadata/_custom_type_script = "uid://rpdnx617xg55"
+
+[sub_resource type="Resource" id="Resource_x2y12"]
+script = ExtResource("5_qlg0r")
+min_speed = 175.0
+max_speed = 250.0
+acceleration = 15.0
+friction = 30.0
+dirt_friction = 100.0
+metadata/_custom_type_script = "uid://rpdnx617xg55"
+
+[sub_resource type="Resource" id="Resource_u5sy4"]
+script = ExtResource("5_qlg0r")
+min_speed = 225.0
+max_speed = 300.0
+acceleration = 10.0
+friction = 30.0
+dirt_friction = 100.0
+metadata/_custom_type_script = "uid://rpdnx617xg55"
+
+[sub_resource type="Resource" id="Resource_fjrip"]
+script = ExtResource("5_qlg0r")
+min_speed = 275.0
+max_speed = 350.0
+acceleration = 5.0
+friction = 30.0
+dirt_friction = 100.0
+metadata/_custom_type_script = "uid://rpdnx617xg55"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3v2ag"]
+size = Vector2(25, 4)
+
+[node name="Player" type="CharacterBody2D" unique_id=1803294097]
+y_sort_enabled = true
+collision_layer = 10
+collision_mask = 0
+script = ExtResource("1_g2els")
+
+[node name="CarAppearance" parent="." unique_id=210036298 instance=ExtResource("1_3vyb7")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=698761926]
+position = Vector2(12, 3)
+shape = SubResource("RectangleShape2D_5ten4")
+
+[node name="GearProgressBar" parent="." unique_id=679250161 instance=ExtResource("3_y4r1p")]
+z_index = 1
+offset_left = -1.0
+offset_top = -13.0
+offset_right = 23.0
+offset_bottom = -7.0
+
+[node name="GearsComponent" type="Node" parent="." unique_id=1384502219]
+script = ExtResource("4_dqkch")
+gears = Array[ExtResource("5_qlg0r")]([SubResource("Resource_cd6ng"), SubResource("Resource_dqkch"), SubResource("Resource_tuyoq"), SubResource("Resource_x2y12"), SubResource("Resource_u5sy4"), SubResource("Resource_fjrip")])
+brake_deceleration = 100.0
+dirt_max_speed = 75.0
+boost_speed = 10.0
+miss_speed = 10.0
+
+[node name="DirtFinder" type="Area2D" parent="." unique_id=740991410]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DirtFinder" unique_id=52293626]
+position = Vector2(12, 3)
+shape = SubResource("RectangleShape2D_3v2ag")
+
+[node name="RoadFinder" type="Area2D" parent="." unique_id=1760221144]
+collision_layer = 0
+collision_mask = 16
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RoadFinder" unique_id=429137069]
+position = Vector2(12, 3)
+shape = SubResource("RectangleShape2D_3v2ag")
+
+[node name="Rainbow" parent="." unique_id=120808942 instance=ExtResource("6_d2wvv")]
+position = Vector2(12, 5)
+
+[node name="Puff" parent="." unique_id=1238407648 instance=ExtResource("7_3v2ag")]
+position = Vector2(12, -14)
+
+[node name="ShiftDebounceTimer" type="Timer" parent="." unique_id=122264692]
+wait_time = 0.5
+one_shot = true
+
+[node name="SFX" type="Node" parent="." unique_id=1090521118]
+
+[node name="Dirt" type="AudioStreamPlayer" parent="SFX" unique_id=104917880]
+volume_db = 4.0
+bus = &"SFX"
+
+[node name="Shift" type="AudioStreamPlayer" parent="SFX" unique_id=906591247]
+bus = &"SFX"
+
+[node name="Miss" type="AudioStreamPlayer" parent="SFX" unique_id=2101068714]
+bus = &"SFX"
+
+[node name="Boost" type="AudioStreamPlayer" parent="SFX" unique_id=310118551]
+bus = &"SFX"
+
+[node name="EngineActive" type="AudioStreamPlayer" parent="SFX" unique_id=2092231756]
+volume_db = -16.0
+bus = &"SFX"
+
+[node name="EngineActive2" type="AudioStreamPlayer" parent="SFX" unique_id=402499122]
+volume_db = -16.0
+bus = &"SFX"
+
+[connection signal="auto_shifted" from="GearsComponent" to="." method="_on_gears_component_auto_shifted"]
+[connection signal="area_entered" from="DirtFinder" to="." method="_on_dirt_finder_area_entered"]
+[connection signal="area_exited" from="DirtFinder" to="." method="_on_dirt_finder_area_exited"]
+[connection signal="area_entered" from="RoadFinder" to="." method="_on_road_finder_area_entered"]
+[connection signal="area_exited" from="RoadFinder" to="." method="_on_road_finder_area_exited"]

@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://b3cbsuw50u0vs"]
+
+[ext_resource type="Script" uid="uid://bxcxu8m2gnw7j" path="res://scripts/hud/hud.gd" id="1_0bx4p"]
+[ext_resource type="PackedScene" uid="uid://kumw68eakia6" path="res://scenes/hud/hud_standings.tscn" id="1_cgeww"]
+[ext_resource type="PackedScene" uid="uid://bvv3isjfwdys" path="res://scenes/hud/hud_countdown.tscn" id="3_v7mo4"]
+[ext_resource type="PackedScene" uid="uid://lu3uw6gu8fhb" path="res://scenes/hud/hud_sign.tscn" id="4_mgtrf"]
+[ext_resource type="PackedScene" uid="uid://c10s3ifiuut2q" path="res://scenes/hud/hud_progress_bar.tscn" id="4_v7mo4"]
+[ext_resource type="PackedScene" uid="uid://us0c7pqg0pv7" path="res://scenes/hud/hud_hint.tscn" id="6_v7mo4"]
+
+[node name="Hud" type="CanvasLayer" unique_id=1299749216]
+script = ExtResource("1_0bx4p")
+
+[node name="Control" type="Control" parent="." unique_id=83698231]
+custom_minimum_size = Vector2(320, 180)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(2, 2)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=424948288]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -42.5
+offset_right = 42.5
+offset_bottom = 64.0
+grow_horizontal = 2
+theme_override_constants/separation = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="Control/VBoxContainer" unique_id=1265445091]
+layout_mode = 2
+theme_override_constants/margin_top = 20
+
+[node name="HudCountdown" parent="Control/VBoxContainer/MarginContainer" unique_id=675004884 instance=ExtResource("3_v7mo4")]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=41053163]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 13.0
+grow_horizontal = 2
+theme_override_constants/separation = 0
+
+[node name="HudStandings" parent="Control/HBoxContainer" unique_id=382724434 instance=ExtResource("1_cgeww")]
+layout_mode = 2
+
+[node name="HudProgressBar" parent="Control/HBoxContainer" unique_id=1413192475 instance=ExtResource("4_v7mo4")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 0
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="Control" unique_id=512749541]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -21.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="HudSign" parent="Control/VBoxContainer3" unique_id=550691904 instance=ExtResource("4_mgtrf")]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 3
+
+[node name="HudHint" parent="Control" unique_id=1241056613 instance=ExtResource("6_v7mo4")]
+visible = false
+layout_mode = 1

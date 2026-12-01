@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DrivatarConfig" format=3 uid="uid://dhtvlcibfoiew"]
+
+[ext_resource type="Script" uid="uid://bable5sembgr" path="res://scripts/drivatar_config.gd" id="1_8ytvp"]
+
+[resource]
+script = ExtResource("1_8ytvp")
+name = "Rex"
+body_color = Color(0.15686275, 0.18039216, 0.23137255, 1)
+stripe_color = Color(0.3019608, 0.4, 0.34901962, 1)
+max_speed = 320.0
+start_speed = 40.0
+min_target_speed = 200.0
+break_decleration = 250.0
+acceleration = 55.0
+turn_speed = 150.0
+skill_ratio = 0.9
+metadata/_custom_type_script = "uid://bable5sembgr"

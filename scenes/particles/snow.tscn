@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cb3q81gk5seq"]
+
+[ext_resource type="Script" uid="uid://bx57rth127yba" path="res://scripts/particles/snow.gd" id="1_gpwb7"]
+[ext_resource type="PackedScene" uid="uid://bu2ml86jxstrg" path="res://scenes/particles/slow_snow.tscn" id="2_wrud3"]
+[ext_resource type="PackedScene" uid="uid://crmmivyoyvlay" path="res://scenes/particles/medium_snow.tscn" id="3_u8bmt"]
+[ext_resource type="PackedScene" uid="uid://bnw74b2jkmo8f" path="res://scenes/particles/fast_snow.tscn" id="4_btvfh"]
+
+[node name="Snow" type="CanvasLayer" unique_id=127652312]
+script = ExtResource("1_gpwb7")
+
+[node name="SlowSnow" parent="." unique_id=92932990 instance=ExtResource("2_wrud3")]
+position = Vector2(500, 0)
+
+[node name="MediumSnow" parent="." unique_id=1242750424 instance=ExtResource("3_u8bmt")]
+position = Vector2(625, 0)
+
+[node name="FastSnow" parent="." unique_id=1504742625 instance=ExtResource("4_btvfh")]
+position = Vector2(621, 179)

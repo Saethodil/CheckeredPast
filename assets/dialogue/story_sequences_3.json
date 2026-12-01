@@ -1,0 +1,104 @@
+{
+  "name": "Post-Race 1",
+  "location": "Track",
+  "weather": "spring",
+  "music": "victory",
+  "dialogue": [
+	{
+	  "speaker": "Suzy",
+	  "emotion": "thrilled",
+	  "text": "What a rush!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "thrilled",
+	  "text": "You did it kid!",
+	  "type": "speech"
+	},
+	{
+	  "type": "pause"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "music": "rex",
+	  "text": "Yeah, not bad.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "angry",
+	  "text": "You....",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Toto",
+	  "emotion": "angry",
+	  "text": "Grrrr....",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "concerned",
+	  "text": "Easy now, I just came here to congratulate you on your victory.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "angry",
+	  "text": "How about giving me back my dad’s car as a reward?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "text": [
+		  "Ha! You’ll have to beat me on track for that.",
+          "And you’ve got a long way to go before you can challenge the champ."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "annoyed",
+	  "text": "More like chimp?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "unenthused",
+	  "text": "I heard chump.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Rex",
+	  "emotion": "standard",
+	  "text": [
+		  "That's cute. Anyway, I've gotta get going.",
+		  "Oh, and your father would be proud.",
+          "Later."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "angry",
+	  "music": "none",
+	  "text": "You don’t get to speak for him!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "concerned",
+	  "text": "Deep breaths. He’s just trying to get under your skin.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "angry",
+	  "text": "I’m going to get that car back if it’s the last thing I do.",
+	  "type": "speech"
+	}
+  ]
+}

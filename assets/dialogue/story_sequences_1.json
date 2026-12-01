@@ -1,0 +1,112 @@
+{
+  "name": "Intro",
+  "location": "Garage",
+  "weather": "spring",
+  "music": "garage",
+  "dialogue": [
+	{
+	  "speaker": "Suzy",
+	  "emotion": "standard",
+	  "text": "Hey Uncle Fender!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": "Ah, Suzy... Just a moment. I’ll be right with you.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Toto",
+	  "emotion": "standard",
+	  "text": "Ruff!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "unenthused",
+	  "text": "Okay, okay... I'm coming.",
+	  "type": "speech"
+	},
+	{
+	  "type": "pause"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": "How are you, Lord Toto of House Wolf?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Toto",
+	  "emotion": "standard",
+	  "text": "Ruff!",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": [
+			"I'm glad to hear it.",
+			"So what brings you in? How are you holding up?"
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "sad",
+	  "text": "It's been hard without him, you know?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "sad",
+	  "text": "I know kiddo...",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "confident",
+	  "text": "But I'm joining the Shift Racing League and I was wond..",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": "I'm in.",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "unconfident",
+	  "text": "You're in? Just like that?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": [
+			"Just like that.",
+			"It was only a matter of time before you joined.",
+			"You’ve been talking about it since you could barely run.",
+			"And you need all the help you can get."
+		],
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Suzy",
+	  "emotion": "annoyed",
+	  "text": "What's that supposed to mean?",
+	  "type": "speech"
+	},
+	{
+	  "speaker": "Fender",
+	  "emotion": "standard",
+	  "text": [
+			"It means we're going to get your dad's car back together.",
+			"It also means you came to the right place. So let's get started!"
+		],
+	  "type": "speech"
+	}
+  ]
+}

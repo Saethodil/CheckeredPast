@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://c2wpst026phyp"]
+
+[ext_resource type="Script" uid="uid://fpkfe2l6tq8s" path="res://scripts/race.gd" id="1_l0hv7"]
+[ext_resource type="Resource" uid="uid://bfcisrt2u7iyh" path="res://scenes/levels/level_3.tres" id="2_cd6ng"]
+[ext_resource type="PackedScene" uid="uid://b3cbsuw50u0vs" path="res://scenes/hud/hud.tscn" id="2_r6hvi"]
+[ext_resource type="Texture2D" uid="uid://d3h16qi8e0uso" path="res://assets/sprites/grass.png" id="3_cd6ng"]
+[ext_resource type="Script" uid="uid://vvjn36mcdg0a" path="res://scripts/level_manager.gd" id="4_h861m"]
+[ext_resource type="Script" uid="uid://d01i62423i2v4" path="res://scripts/race_camera.gd" id="6_l0hv7"]
+[ext_resource type="PackedScene" uid="uid://duaqmpkyucs3a" path="res://scenes/player.tscn" id="7_kidlu"]
+[ext_resource type="PackedScene" uid="uid://cb3q81gk5seq" path="res://scenes/particles/snow.tscn" id="8_cd6ng"]
+[ext_resource type="PackedScene" uid="uid://d13workfht3rm" path="res://scenes/particles/leaves.tscn" id="9_h861m"]
+
+[sub_resource type="Curve" id="Curve_bpx2o"]
+_data = [Vector2(0, 0.015384674), 0.0, 0.0, 0, 0, Vector2(1, 0.98356164), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[node name="Race" type="Node2D" unique_id=1916487370]
+y_sort_enabled = true
+script = ExtResource("1_l0hv7")
+level = ExtResource("2_cd6ng")
+
+[node name="Hud" parent="." unique_id=1994877437 instance=ExtResource("2_r6hvi")]
+
+[node name="Background" type="Parallax2D" parent="." unique_id=1246747206]
+repeat_size = Vector2(320, 180)
+repeat_times = 3
+
+[node name="Sprite" type="Sprite2D" parent="Background" unique_id=1411081717]
+texture = ExtResource("3_cd6ng")
+centered = false
+
+[node name="Level" type="Node2D" parent="." unique_id=2035203399]
+
+[node name="Roads" type="Node2D" parent="Level" unique_id=56588034]
+
+[node name="Waypoints" type="Node2D" parent="Level" unique_id=1705491327]
+
+[node name="IdealPath" type="Path2D" parent="Level" unique_id=1501359697]
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Level/IdealPath" unique_id=1786448664]
+loop = false
+
+[node name="LevelManager" type="Node" parent="." unique_id=2113948439 node_paths=PackedStringArray("road_container", "waypoint_container", "drivatar_container", "ideal_path", "ideal_path_follow")]
+script = ExtResource("4_h861m")
+road_container = NodePath("../Level/Roads")
+waypoint_container = NodePath("../Level/Waypoints")
+drivatar_turn_radius_curve = SubResource("Curve_bpx2o")
+drivatar_container = NodePath("../Drivatars")
+ideal_path = NodePath("../Level/IdealPath")
+ideal_path_follow = NodePath("../Level/IdealPath/PathFollow2D")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=662701963 node_paths=PackedStringArray("target")]
+position = Vector2(7, 156)
+zoom = Vector2(2, 2)
+process_callback = 0
+limit_left = 0
+position_smoothing_enabled = true
+editor_draw_limits = true
+editor_draw_drag_margin = true
+script = ExtResource("6_l0hv7")
+target = NodePath("../Player")
+
+[node name="VFX" type="Node2D" parent="." unique_id=1280837574]
+
+[node name="Snow" parent="VFX" unique_id=127652312 instance=ExtResource("8_cd6ng")]
+
+[node name="Leaves" parent="VFX" unique_id=758923855 instance=ExtResource("9_h861m")]
+
+[node name="Drivatars" type="Node2D" parent="." unique_id=1694452013]
+y_sort_enabled = true
+
+[node name="Player" parent="." unique_id=1803294097 instance=ExtResource("7_kidlu")]
+z_index = 1
+position = Vector2(7, 150)
+
+[node name="SFX" type="Node" parent="." unique_id=513993606]
+
+[node name="SignUp" type="AudioStreamPlayer" parent="SFX" unique_id=1157876270]
+bus = &"SFX"
+
+[node name="Confetti" type="AudioStreamPlayer" parent="SFX" unique_id=762684623]
+bus = &"SFX"
+
+[node name="SignDown" type="AudioStreamPlayer" parent="SFX" unique_id=371413728]
+bus = &"SFX"
+
+[node name="SignUpLong" type="AudioStreamPlayer" parent="SFX" unique_id=348578349]
+bus = &"SFX"
+
+[node name="SignDownLong" type="AudioStreamPlayer" parent="SFX" unique_id=669225836]
+bus = &"SFX"
+
+[node name="SignStraight" type="AudioStreamPlayer" parent="SFX" unique_id=199809147]
+bus = &"SFX"
+
+[connection signal="finished" from="LevelManager" to="." method="_on_level_manager_finished"]
+[connection signal="sign_ended" from="LevelManager" to="." method="_on_level_manager_sign_ended"]
+[connection signal="sign_started" from="LevelManager" to="." method="_on_level_manager_sign_started"]
+[connection signal="gear_shifted" from="Player" to="." method="_on_player_gear_shifted"]
+[connection signal="waypoint_reached" from="Player" to="." method="_on_player_waypoint_reached"]

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DrivatarConfig" format=3 uid="uid://da01gg1kk8mjb"]
+
+[ext_resource type="Script" uid="uid://bable5sembgr" path="res://scripts/drivatar_config.gd" id="1_sb8f8"]
+
+[resource]
+script = ExtResource("1_sb8f8")
+name = "Chloe"
+body_color = Color(0.92941177, 0.6666667, 0.6392157, 1)
+stripe_color = Color(0.81960785, 0.4117647, 0.45490196, 1)
+max_speed = 320.0
+start_speed = 20.0
+min_target_speed = 200.0
+break_decleration = 200.0
+acceleration = 70.0
+turn_speed = 150.0
+skill_ratio = 0.75
+metadata/_custom_type_script = "uid://bable5sembgr"

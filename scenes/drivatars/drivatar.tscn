@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://ctnl5p8d0rmo2"]
+
+[ext_resource type="PackedScene" uid="uid://doiyueuotoj53" path="res://scenes/car_appearance.tscn" id="1_7xexc"]
+[ext_resource type="Script" uid="uid://cafoagjbd5fv7" path="res://scripts/drivatar.gd" id="1_24fwj"]
+[ext_resource type="Texture2D" uid="uid://dvf5vpn3k7ucb" path="res://assets/sprites/debug_square.png" id="3_t7g0e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_16h3v"]
+size = Vector2(25, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t7g0e"]
+size = Vector2(25, 4)
+
+[node name="Drivatar" type="CharacterBody2D" unique_id=828161401]
+z_index = 1
+y_sort_enabled = true
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_24fwj")
+
+[node name="DebugTargetSprite" type="Sprite2D" parent="." unique_id=882304913]
+visible = false
+top_level = true
+texture = ExtResource("3_t7g0e")
+
+[node name="CarAppearance" parent="." unique_id=210036298 instance=ExtResource("1_7xexc")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=491433256]
+position = Vector2(12, 3)
+shape = SubResource("RectangleShape2D_16h3v")
+
+[node name="WaypointDeviationFlipTimer" type="Timer" parent="." unique_id=790650399]
+wait_time = 3.0
+one_shot = true
+
+[node name="DirtFinder" type="Area2D" parent="." unique_id=779734696]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DirtFinder" unique_id=466711635]
+position = Vector2(12, 3)
+shape = SubResource("RectangleShape2D_t7g0e")
+
+[connection signal="timeout" from="WaypointDeviationFlipTimer" to="." method="_on_waypoint_deviation_flip_timer_timeout"]
+[connection signal="area_entered" from="DirtFinder" to="." method="_on_dirt_finder_area_entered"]
+[connection signal="area_exited" from="DirtFinder" to="." method="_on_dirt_finder_area_exited"]

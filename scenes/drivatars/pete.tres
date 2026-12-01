@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="DrivatarConfig" format=3 uid="uid://b76eu2cpa5iba"]
+
+[ext_resource type="Script" uid="uid://bable5sembgr" path="res://scripts/drivatar_config.gd" id="1_ndi6p"]
+
+[resource]
+script = ExtResource("1_ndi6p")
+name = "Pete"
+body_color = Color(0.89411765, 0.44705883, 0.34901962, 1)
+stripe_color = Color(0.7647059, 0.23529412, 0.2509804, 1)
+max_speed = 295.0
+start_speed = 10.0
+min_target_speed = 200.0
+break_decleration = 100.0
+acceleration = 70.0
+turn_speed = 150.0
+skill_ratio = 0.7
+metadata/_custom_type_script = "uid://bable5sembgr"

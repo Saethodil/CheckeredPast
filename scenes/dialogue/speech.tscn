@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://dqev72o8vywgg"]
+
+[ext_resource type="Script" uid="uid://bcg4susqk8pd2" path="res://scripts/dialogue/speech.gd" id="1_wgdbi"]
+[ext_resource type="Texture2D" uid="uid://d05ndd55ektoe" path="res://assets/dialogue/speakers/Suzy-standard.png" id="2_ttnui"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c6ju4"]
+bg_color = Color(0.7647059, 0.23529412, 0.2509804, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.7647059, 0.23529412, 0.2509804, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ttnui"]
+bg_color = Color(0.20392157, 0.24705882, 0.25490198, 1)
+
+[node name="SpeechContainer" type="VBoxContainer" unique_id=13663853]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -640.0
+offset_top = -360.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_constants/separation = -18
+script = ExtResource("1_wgdbi")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1818611989]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = -4
+
+[node name="CenterContainer" type="CenterContainer" parent="VBoxContainer" unique_id=2140540912]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer2" type="MarginContainer" parent="VBoxContainer/CenterContainer" unique_id=492025583]
+layout_mode = 2
+
+[node name="AvatarPanel" type="ColorRect" parent="VBoxContainer/CenterContainer/MarginContainer2" unique_id=859948730]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(164, 164)
+layout_mode = 2
+color = Color(0.3529412, 0.21176471, 0.11764706, 1)
+
+[node name="Avatar" type="TextureRect" parent="VBoxContainer/CenterContainer/MarginContainer2" unique_id=530536355]
+unique_name_in_owner = true
+custom_maximum_size = Vector2(152, 152)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_ttnui")
+
+[node name="NameMarginContainer" type="MarginContainer" parent="." unique_id=862424637]
+z_index = 1
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_right = 500
+
+[node name="NamePanel" type="Panel" parent="NameMarginContainer" unique_id=1234349250]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_c6ju4")
+
+[node name="NameLabel" type="Label" parent="NameMarginContainer" unique_id=269484207]
+unique_name_in_owner = true
+z_index = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Suzy"
+horizontal_alignment = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=770715840]
+custom_minimum_size = Vector2(0, 104)
+layout_mode = 2
+
+[node name="TextPanel" type="Panel" parent="PanelContainer" unique_id=1040536215]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ttnui")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=1687207793]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 15
+
+[node name="TextContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=859585581]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TextLabel" type="RichTextLabel" parent="PanelContainer/MarginContainer/TextContainer" unique_id=2012696446]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 24
+bbcode_enabled = true
+text = "[shake]Lorem ipsum[/shake] dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim venia."
+fit_content = true
+scroll_active = false
+vertical_alignment = 1
+
+[node name="NextIndicatorContainer" type="MarginContainer" parent="PanelContainer" unique_id=891127913]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/NextIndicatorContainer" unique_id=17997609]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/NextIndicatorContainer/HBoxContainer" unique_id=718874315]
+layout_mode = 2

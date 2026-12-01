@@ -1,0 +1,286 @@
+[gd_scene format=3 uid="uid://doiyueuotoj53"]
+
+[ext_resource type="Texture2D" uid="uid://uef7aauubeqg" path="res://assets/sprites/car_body.png" id="1_50v30"]
+[ext_resource type="PackedScene" uid="uid://dfpwelelyqc8m" path="res://scenes/particles/exhaust.tscn" id="1_jtldb"]
+[ext_resource type="Script" uid="uid://xtt1t2coyf5d" path="res://scripts/car_appearance.gd" id="1_yh75h"]
+[ext_resource type="Texture2D" uid="uid://ctji4hy77xl82" path="res://assets/sprites/car_stripe.png" id="2_jtldb"]
+[ext_resource type="Texture2D" uid="uid://cynx2fwp8um00" path="res://assets/sprites/car_outline.png" id="3_3mrxu"]
+[ext_resource type="Shader" uid="uid://dnfn0lo3y7x0h" path="res://shaders/flash.gdshader" id="3_y4grg"]
+[ext_resource type="PackedScene" uid="uid://c1g3eqskywg2h" path="res://scenes/particles/dirt.tscn" id="6_g0njq"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g0njq"]
+resource_local_to_scene = true
+shader = ExtResource("3_y4grg")
+shader_parameter/flash_color = Color(1, 1, 1, 1)
+shader_parameter/flash_value = 0.0
+shader_parameter/texture_only = false
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_y4grg"]
+resource_local_to_scene = true
+shader = ExtResource("3_y4grg")
+shader_parameter/flash_color = Color(1, 1, 1, 1)
+shader_parameter/flash_value = 0.0
+shader_parameter/texture_only = false
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ifq7f"]
+resource_local_to_scene = true
+shader = ExtResource("3_y4grg")
+shader_parameter/flash_color = Color(1, 1, 1, 1)
+shader_parameter/flash_value = 0.0
+shader_parameter/texture_only = false
+
+[sub_resource type="Animation" id="Animation_50v30"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BodySprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("StripeSprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OutlineSprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_jtldb"]
+resource_name = "drive"
+length = 0.8
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BodySprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 1, 2, 3]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("StripeSprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 1, 2, 3]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OutlineSprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 1, 2, 3]
+}
+
+[sub_resource type="Animation" id="Animation_3mrxu"]
+resource_name = "idle"
+length = 0.001
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OutlineSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("StripeSprite:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("BodySprite:frame")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3mrxu"]
+_data = {
+&"RESET": SubResource("Animation_50v30"),
+&"drive": SubResource("Animation_jtldb"),
+&"idle": SubResource("Animation_3mrxu")
+}
+
+[sub_resource type="Animation" id="Animation_y4grg"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BodySprite:material:shader_parameter/flash_value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("StripeSprite:material:shader_parameter/flash_value")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OutlineSprite:material:shader_parameter/flash_value")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_bm2bg"]
+resource_name = "flas"
+length = 0.39999999999999997
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("BodySprite:material:shader_parameter/flash_value")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("StripeSprite:material:shader_parameter/flash_value")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OutlineSprite:material:shader_parameter/flash_value")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 1.0, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ifq7f"]
+_data = {
+&"RESET": SubResource("Animation_y4grg"),
+&"flash": SubResource("Animation_bm2bg")
+}
+
+[node name="CarAppearance" type="Node2D" unique_id=210036298]
+script = ExtResource("1_yh75h")
+
+[node name="Exhaust" parent="." unique_id=120808942 instance=ExtResource("1_jtldb")]
+position = Vector2(0, 3)
+
+[node name="BodySprite" type="Sprite2D" parent="." unique_id=1687490016]
+modulate = Color(1, 0, 1, 1)
+material = SubResource("ShaderMaterial_g0njq")
+position = Vector2(0, -5)
+texture = ExtResource("1_50v30")
+centered = false
+hframes = 8
+
+[node name="StripeSprite" type="Sprite2D" parent="." unique_id=354644497]
+modulate = Color(0, 1, 1, 1)
+material = SubResource("ShaderMaterial_y4grg")
+position = Vector2(0, -5)
+texture = ExtResource("2_jtldb")
+centered = false
+hframes = 8
+
+[node name="OutlineSprite" type="Sprite2D" parent="." unique_id=620268008]
+material = SubResource("ShaderMaterial_ifq7f")
+position = Vector2(0, -5)
+texture = ExtResource("3_3mrxu")
+centered = false
+hframes = 8
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2106400885]
+libraries/ = SubResource("AnimationLibrary_3mrxu")
+autoplay = &"idle"
+
+[node name="FlashAnimationPlayer" type="AnimationPlayer" parent="." unique_id=1172495067]
+libraries/ = SubResource("AnimationLibrary_ifq7f")
+
+[node name="Dirt" parent="." unique_id=1260693866 instance=ExtResource("6_g0njq")]
+position = Vector2(12, 5)
+emitting = false

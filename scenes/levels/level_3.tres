@@ -1,0 +1,135 @@
+[gd_resource type="Resource" script_class="Level" format=3 uid="uid://bfcisrt2u7iyh"]
+
+[ext_resource type="Texture2D" uid="uid://dxc0cfrps284h" path="res://assets/sprites/fall.png" id="1_fp7a6"]
+[ext_resource type="Script" uid="uid://bable5sembgr" path="res://scripts/drivatar_config.gd" id="1_smybl"]
+[ext_resource type="Resource" uid="uid://dhtvlcibfoiew" path="res://scenes/drivatars/rex.tres" id="3_1wu25"]
+[ext_resource type="Script" uid="uid://cc4uhgle2ltwt" path="res://scripts/level_segment.gd" id="5_bxcnv"]
+[ext_resource type="Resource" uid="uid://bifbimhi5lc5d" path="res://scenes/roads/road_straight.tres" id="6_ipdjs"]
+[ext_resource type="Resource" uid="uid://docsqax0ngucw" path="res://scenes/roads/road_curve_sine.tres" id="7_8xwid"]
+[ext_resource type="Resource" uid="uid://cmse64fusnnpb" path="res://scenes/roads/road_curve_up_1.tres" id="8_yaom5"]
+[ext_resource type="Resource" uid="uid://ckqtcqlunjxhx" path="res://scenes/roads/road_curve_up_long.tres" id="9_smybl"]
+[ext_resource type="Script" uid="uid://b8vcen8aotvr1" path="res://scripts/level.gd" id="10_85btj"]
+[ext_resource type="Resource" uid="uid://c4qm3i4jn3yv1" path="res://scenes/roads/road_curve_down_long.tres" id="10_fp7a6"]
+[ext_resource type="Resource" uid="uid://rdvwe7h58yb6" path="res://scenes/roads/road_u_curve_up.tres" id="12_obgkd"]
+
+[sub_resource type="Resource" id="Resource_4waxo"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+repeat_count = 4
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_obgkd"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("8_yaom5")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_nmt4d"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_smybl"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("9_smybl")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_3ktt5"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_h861m"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("7_8xwid")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_ut87i"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_2j5xl"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("7_8xwid")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_ipdjs"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_yaom5"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("10_fp7a6")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_fp7a6"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_3nh35"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("9_smybl")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_85btj"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("10_fp7a6")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_b32ac"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_lwevk"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("8_yaom5")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_8ytvp"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("9_smybl")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_rgu6p"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+repeat_count = 2
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_177nq"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("12_obgkd")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_ceneo"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("7_8xwid")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_dxgoq"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("9_smybl")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[sub_resource type="Resource" id="Resource_gao0b"]
+script = ExtResource("5_bxcnv")
+slot = ExtResource("6_ipdjs")
+metadata/_custom_type_script = "uid://cc4uhgle2ltwt"
+
+[resource]
+script = ExtResource("10_85btj")
+segments = Array[ExtResource("5_bxcnv")]([SubResource("Resource_4waxo"), SubResource("Resource_obgkd"), SubResource("Resource_nmt4d"), SubResource("Resource_smybl"), SubResource("Resource_3ktt5"), SubResource("Resource_h861m"), SubResource("Resource_ut87i"), SubResource("Resource_2j5xl"), SubResource("Resource_ipdjs"), SubResource("Resource_yaom5"), SubResource("Resource_fp7a6"), SubResource("Resource_3nh35"), SubResource("Resource_85btj"), SubResource("Resource_b32ac"), SubResource("Resource_lwevk"), SubResource("Resource_8ytvp"), SubResource("Resource_rgu6p"), SubResource("Resource_177nq"), SubResource("Resource_ceneo"), SubResource("Resource_dxgoq"), SubResource("Resource_gao0b")])
+drivatars = Array[ExtResource("1_smybl")]([ExtResource("3_1wu25")])
+background = ExtResource("1_fp7a6")
+music = "race_3"
+vfx = 0
+metadata/_custom_type_script = "uid://b8vcen8aotvr1"

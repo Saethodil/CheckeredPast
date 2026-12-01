@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bt22x3cnc02on"]
+
+[sub_resource type="Gradient" id="Gradient_mhmg1"]
+offsets = PackedFloat32Array(0, 0.68877554, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="Gradient" id="Gradient_jln03"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.25, 0.5, 0.75)
+colors = PackedColorArray(0.88235295, 0.65882355, 0.27058825, 1, 0.7607843, 0.8392157, 0.30980393, 1, 0.81960785, 0.4117647, 0.45490196, 1, 0.3882353, 0.76862746, 0.8, 1)
+
+[node name="Puff" type="CPUParticles2D" unique_id=120808942]
+emitting = false
+lifetime = 0.5
+one_shot = true
+explosiveness = 0.4
+randomness = 0.2
+local_coords = true
+emission_shape = 3
+emission_rect_extents = Vector2(10, 1)
+direction = Vector2(0, -1)
+spread = 10.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 15.0
+initial_velocity_max = 20.0
+scale_amount_max = 2.0
+color_ramp = SubResource("Gradient_mhmg1")
+color_initial_ramp = SubResource("Gradient_jln03")

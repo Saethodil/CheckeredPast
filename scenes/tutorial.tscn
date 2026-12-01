@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dpu7c5oerkk06"]
+
+[ext_resource type="Script" uid="uid://byr8kklcvq3eq" path="res://scripts/tutorial.gd" id="1_tbcdj"]
+[ext_resource type="PackedScene" uid="uid://c8sebn3edtfkk" path="res://scenes/tutorial_input_hint_wide.tscn" id="4_0hilk"]
+[ext_resource type="PackedScene" uid="uid://cvaklkmm2ahl8" path="res://scenes/tutorial_input_hint.tscn" id="5_ej4tf"]
+[ext_resource type="Script" uid="uid://b2lvacm0g18sn" path="res://scripts/tutorial_track_manager.gd" id="5_gbqnl"]
+[ext_resource type="PackedScene" uid="uid://b3cbsuw50u0vs" path="res://scenes/hud/hud.tscn" id="5_wr8iv"]
+[ext_resource type="Resource" uid="uid://bifbimhi5lc5d" path="res://scenes/roads/road_straight.tres" id="6_ckvwl"]
+[ext_resource type="Texture2D" uid="uid://d3h16qi8e0uso" path="res://assets/sprites/grass.png" id="6_e13mp"]
+[ext_resource type="Script" uid="uid://d3xtrv4niysf3" path="res://scripts/road_slot.gd" id="7_g2equ"]
+[ext_resource type="Script" uid="uid://d01i62423i2v4" path="res://scripts/race_camera.gd" id="8_cmspm"]
+[ext_resource type="Resource" uid="uid://cmse64fusnnpb" path="res://scenes/roads/road_curve_up_1.tres" id="8_tbcdj"]
+[ext_resource type="Resource" uid="uid://cdsqvdq2tmpl3" path="res://scenes/roads/road_curve_down_1.tres" id="9_ej4tf"]
+[ext_resource type="PackedScene" uid="uid://duaqmpkyucs3a" path="res://scenes/player.tscn" id="9_ikfo1"]
+
+[node name="Tutorial" type="Node2D" unique_id=1916487370]
+y_sort_enabled = true
+script = ExtResource("1_tbcdj")
+
+[node name="Hud" parent="." unique_id=1994877437 instance=ExtResource("5_wr8iv")]
+
+[node name="Background" type="Parallax2D" parent="." unique_id=1246747206]
+repeat_size = Vector2(320, 180)
+repeat_times = 3
+
+[node name="Sprite" type="Sprite2D" parent="Background" unique_id=1411081717]
+texture = ExtResource("6_e13mp")
+centered = false
+
+[node name="Level" type="Node2D" parent="." unique_id=2035203399]
+
+[node name="Roads" type="Node2D" parent="Level" unique_id=56588034]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=662701963 node_paths=PackedStringArray("target")]
+position = Vector2(7, 156)
+zoom = Vector2(2, 2)
+process_callback = 0
+limit_left = 0
+limit_top = -140
+limit_bottom = 180
+position_smoothing_enabled = true
+editor_draw_limits = true
+editor_draw_drag_margin = true
+script = ExtResource("8_cmspm")
+target = NodePath("../Player")
+
+[node name="Player" parent="." unique_id=1803294097 instance=ExtResource("9_ikfo1")]
+z_index = 1
+position = Vector2(7, 43)
+
+[node name="Inputs" type="Node2D" parent="Player" unique_id=1511185715]
+position = Vector2(0, 5)
+
+[node name="Accelerate" parent="Player/Inputs" unique_id=1501865621 instance=ExtResource("5_ej4tf")]
+visible = false
+
+[node name="Shift" parent="Player/Inputs" unique_id=727021415 instance=ExtResource("4_0hilk")]
+visible = false
+
+[node name="TrackManager" type="Node" parent="." unique_id=569595057 node_paths=PackedStringArray("road_container")]
+script = ExtResource("5_gbqnl")
+straight_slot = ExtResource("6_ckvwl")
+curve_slots = Array[ExtResource("7_g2equ")]([ExtResource("8_tbcdj"), ExtResource("9_ej4tf")])
+road_container = NodePath("../Level/Roads")
+
+[node name="SFX" type="Node" parent="." unique_id=513993606]
+
+[node name="SignUp" type="AudioStreamPlayer" parent="SFX" unique_id=1157876270]
+bus = &"SFX"
+
+[node name="SignDown" type="AudioStreamPlayer" parent="SFX" unique_id=371413728]
+bus = &"SFX"
+
+[node name="Hint" type="AudioStreamPlayer" parent="SFX" unique_id=60839813]
+bus = &"SFX"
+
+[connection signal="sign_ended" from="TrackManager" to="." method="_on_track_manager_sign_ended"]
+[connection signal="sign_started" from="TrackManager" to="." method="_on_track_manager_sign_started"]

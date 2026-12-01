@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://lu3uw6gu8fhb"]
+
+[ext_resource type="Texture2D" uid="uid://b5ikfqg3tww7p" path="res://assets/sprites/signs/sign_strip_background.png" id="1_oluev"]
+[ext_resource type="Script" uid="uid://ctgoimviy1uxs" path="res://scripts/hud/hud_sign.gd" id="2_oluev"]
+[ext_resource type="Texture2D" uid="uid://r8fu0x7onp4g" path="res://assets/sprites/signs/sign_long.png" id="3_xqpc6"]
+[ext_resource type="Texture2D" uid="uid://d0fv35tddmakw" path="res://assets/sprites/signs/sign_long_curve_down_2.png" id="4_838fp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_oluev"]
+texture = ExtResource("1_oluev")
+texture_margin_left = 1.0
+texture_margin_top = 1.0
+texture_margin_right = 1.0
+texture_margin_bottom = 1.0
+
+[node name="HudSign" type="PanelContainer" unique_id=550691904]
+offset_right = 15.0
+offset_bottom = 90.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_oluev")
+script = ExtResource("2_oluev")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1222363360]
+layout_mode = 2
+theme_override_constants/margin_left = 2
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 2
+theme_override_constants/margin_bottom = 2
+
+[node name="Background" type="TextureRect" parent="MarginContainer" unique_id=1252588643]
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("3_xqpc6")
+stretch_mode = 2
+
+[node name="Foreground" type="TextureRect" parent="MarginContainer" unique_id=1099101773]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("4_838fp")
+stretch_mode = 2

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d13workfht3rm"]
+
+[ext_resource type="Script" uid="uid://dcyrr57e4ptpt" path="res://scripts/particles/leaves.gd" id="1_1o0h2"]
+[ext_resource type="PackedScene" uid="uid://cpd2vcgwjvyw1" path="res://scenes/particles/slow_leaves.tscn" id="2_ac4j1"]
+[ext_resource type="PackedScene" uid="uid://cjkcm2ncrgmgr" path="res://scenes/particles/medium_leaves.tscn" id="3_s6h8o"]
+[ext_resource type="PackedScene" uid="uid://4wko2gg3oxbb" path="res://scenes/particles/fast_leaves.tscn" id="4_ytlgl"]
+
+[node name="Leaves" type="CanvasLayer" unique_id=758923855]
+script = ExtResource("1_1o0h2")
+
+[node name="SlowLeaves" parent="." unique_id=1749770783 instance=ExtResource("2_ac4j1")]
+position = Vector2(320, 180)
+
+[node name="MediumLeaves" parent="." unique_id=1111289645 instance=ExtResource("3_s6h8o")]
+position = Vector2(320, 180)
+
+[node name="FastLeaves" parent="." unique_id=571322042 instance=ExtResource("4_ytlgl")]
+position = Vector2(320, 180)

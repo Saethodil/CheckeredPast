@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dvdk5u83xrlmx"]
+
+[ext_resource type="Script" uid="uid://ctitag6mi55v0" path="res://scripts/dialogue/dialogue_main.gd" id="1_esus1"]
+[ext_resource type="PackedScene" uid="uid://d13workfht3rm" path="res://scenes/particles/leaves.tscn" id="3_k5n7q"]
+[ext_resource type="PackedScene" uid="uid://cb3q81gk5seq" path="res://scenes/particles/snow.tscn" id="4_plens"]
+
+[node name="DialogueMain" type="Node2D" unique_id=601819861]
+script = ExtResource("1_esus1")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1845969351]
+offset_right = 640.0
+offset_bottom = 40.0
+expand_mode = 5
+
+[node name="BackgroundBlurred" type="TextureRect" parent="." unique_id=1506866001]
+modulate = Color(1, 1, 1, 0)
+offset_top = -200.0
+offset_right = 640.0
+offset_bottom = 360.0
+
+[node name="Leaves" parent="." unique_id=1916228136 instance=ExtResource("3_k5n7q")]
+
+[node name="Snow" parent="." unique_id=1427398484 instance=ExtResource("4_plens")]
+
+[node name="DialogueLayer" type="CanvasLayer" parent="." unique_id=1828317522]
